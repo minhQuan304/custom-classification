@@ -1,0 +1,33 @@
+# Environments
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm / IDEs
+.idea/
+.vscode/
+
+# Project Data and Checkpoints
+/data/
+/checkpoint/
+*.pth
+*.pt
+/image_path/
+/report/
+
+# Legacy / Unrelated files
+lesson1*.py
+lesson1/
+lesson2*.py
+
+# OS generated files
+.DS_Store
+Thumbs.db
